@@ -44,8 +44,7 @@ After having solved the version control part, everything worked well on my local
 
 But, there's always a solution to every problem. That's where Docker containers came in as a lifesaver. Docker containers allow you to create a virtual environment with all the necessary packages and dependencies installed. This way, you can run your code on any hardware, no matter what operating system is installed, without having to worry about compatibility issues. And, if someone else wants to reproduce your work, they can easily access the container and run your code without having to install anything on their own machine.
 
-To get started with Docker, I first had to install it on my local computer. The installation process is straightforward and the Docker website provides step-by-step instructions for different operating systems.Here's the link to the Docker installation guide for MacOS: https://docs.docker.com/docker-for-mac/install/
-And for Ubuntu: https://docs.docker.com/engine/install/ubuntu/
+To get started with Docker, I first had to install it on my local computer. The installation process is straightforward and the Docker website provides step-by-step instructions for different operating systems. Here's the link to the Docker [installation guide for MacOS](https://docs.docker.com/docker-for-mac/install/) and for [Ubuntu](https://docs.docker.com/engine/install/ubuntu/).
 
 I found the Docker website to be very helpful, with a lot of resources and tutorials available. Once I had Docker installed, it was very easy to create virtual environments for my project and work with my code, libraries, and packages, without any compatibility issues.
 
